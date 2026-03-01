@@ -1,2 +1,2 @@
-# Parcial1-ProgramacionI-NombreApellido
+# Parcial1-ProgramacionI-CarlosMendoza
 CARLOS RUBEN MENDOZA SAQUIL
