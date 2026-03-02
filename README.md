@@ -1,2 +1,3 @@
-# Parcial1-ProgramacionI-CarlosMendoza
-CARLOS RUBEN MENDOZA SAQUIL
+* Carlos Ruben Mendoza Saquil
+
+
